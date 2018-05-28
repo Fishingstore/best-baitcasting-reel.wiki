@@ -1,7 +1,7 @@
 ![Best Baitcasting Reels for Saltwater](https://cdn.pixabay.com/photo/2015/08/15/13/28/fishing-889517_960_720.jpg)
 ## Top Options for The Best Baitcasting Reels for Saltwater: How to Pick Yours Now?
 
-_Top Options for The Best Baitcasting Reels for Saltwater: How to Pick Yours Now?_
+_Top Options for The [Best Baitcasting Reels for Saltwater](https://github.com/Fishingstore/best-baitcasting-reel/wiki/Best-Baitcasting-Reels-for-Saltwater/_edit): How to Pick Yours Now?_
 _If you find it hard to purchase the best baitcasting reels for saltwater, I will help and guide you through this article. There are essential things you need to know and vast options you can choose from. So, picking the best one could be a bit confusing. That’s why you need to read the entire post to learn more!_
 
 # Introduction
@@ -106,6 +106,8 @@ However, the reel is heavy to carry, and some reports are saying that it loosens
 |●	Includes rubber gasket for slipping prevention||
 |●	Affordable ||
 
+We reviewed the [Best Baitcasting Reel for Under 100](https://gitlab.com/Fishingstore/best-baitcasting-reel/wikis/Best-Baitcasting-Reel-for-Under-100) available on the market in 2018
+
 **2.	Shimano Curado I Reels**
 
 When it comes to baitcasting reels with a sleek and low-profile design, the Shimano Curado tops the list. It helps reduce vibration and improve smooth retrieving or casting all throughout. 
@@ -184,3 +186,4 @@ Indeed, best baitcasting reels for saltwater is what you need for an extraordina
 
 So, what's your favorite product? Did you enjoy our reviews of the best baitcasting reels for saltwater? Kindly leave us a comment below! 
 
+See our list of the [Best Baitcasting Reel for the Money](https://sites.google.com/view/bestbaitcastingreelforthemoney) here.
