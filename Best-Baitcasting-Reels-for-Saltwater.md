@@ -1,7 +1,7 @@
 ![Best Baitcasting Reels for Saltwater](https://cdn.pixabay.com/photo/2015/08/15/13/28/fishing-889517_960_720.jpg)
 ## Top Options for The Best Baitcasting Reels for Saltwater: How to Pick Yours Now?
 
-_Top Options for The [Best Baitcasting Reels for Saltwater](https://github.com/Fishingstore/best-baitcasting-reel/wiki/Best-Baitcasting-Reels-for-Saltwater/_edit): How to Pick Yours Now?_
+_Top Options for The [Best Baitcasting Reels for Saltwater](https://github.com/Fishingstore/best-baitcasting-reel/wiki/Best-Baitcasting-Reels-for-Saltwater): How to Pick Yours Now?_
 _If you find it hard to purchase the best baitcasting reels for saltwater, I will help and guide you through this article. There are essential things you need to know and vast options you can choose from. So, picking the best one could be a bit confusing. That’s why you need to read the entire post to learn more!_
 
 # Introduction
