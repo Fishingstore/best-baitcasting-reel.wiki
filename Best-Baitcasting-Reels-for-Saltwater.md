@@ -1,10 +1,10 @@
 ![Best Baitcasting Reels for Saltwater](https://cdn.pixabay.com/photo/2015/08/15/13/28/fishing-889517_960_720.jpg)
-## Top Options for The Best Baitcasting Reels for Saltwater: How to Pick Yours Now?
+# Top Options for The Best Baitcasting Reels for Saltwater: How to Pick Yours Now?
 
 _Top Options for The [Best Baitcasting Reels for Saltwater](https://github.com/Fishingstore/best-baitcasting-reel/wiki/Best-Baitcasting-Reels-for-Saltwater): How to Pick Yours Now?_
 _If you find it hard to purchase the best baitcasting reels for saltwater, I will help and guide you through this article. There are essential things you need to know and vast options you can choose from. So, picking the best one could be a bit confusing. That’s why you need to read the entire post to learn more!_
 
-# Introduction
+## Introduction
 
 These days, buying a baitcasting reel could be quite exciting and confusing at the same time. Why? It is because of the many varieties, options available and features too. However, picking the best baitcasting reel for saltwater isn’t actually as complicated as it seems. You’ve heard it right! Just be guided properly, and you are guaranteed with the right product on hand!
 ## Product Comparison Table
@@ -18,7 +18,7 @@ For the top products that you can choose from, consider this table:
 | Shimano Calcutta B Round Reel | $$ | 4.4 | [View](#ShimanoCalcuttaBRoundReel) |
 | Penn Spinfisher V Spinning Reel | $ | 4.4 | [View](#PennSpinfisherVSpinningReel) |
 
-# Baitcasting Reels vs. Spinning Reels
+## Baitcasting Reels vs. Spinning Reels
 Let us first know the difference between baitcasting reels and spinning reels. 
 
 Spinning reels are known because of their natural operability and are considered to be perfect to introduce beginners to fishing. You need to flip the bail, then put the finger on the line and cast. Close the bail and only turn the handle to reel it back in. 
@@ -35,7 +35,7 @@ If you are proficient when it comes to baitcasting reels, then you will master d
  
 For the majority, baitcasting reels are preferred over the spinning reels. 
 
-# Benefits of Baitcasting Reel for Saltwater
+## Benefits of Baitcasting Reel for Saltwater
 For some, using baitcasting could be a bit complicated, however, if you get used to it, you will love the benefits that it could actually offer. Some of these benefits include the following:
 
 ●	You are guaranteed with a bigger line capacity
@@ -48,7 +48,7 @@ For some, using baitcasting could be a bit complicated, however, if you get used
 
 You will love to reap these benefits, so buying the best product must be considered. 
 
-# How to Pick the Best Baitcasting Reels for Saltwater?
+## How to Pick the Best Baitcasting Reels for Saltwater?
 Do you love going on a fishing adventure? If yes, then buying the right baitcasting reels could be a thing in your mind now. But, the process of picking the right one isn’t as easy as that! You have to consider certain things.
 
 Below are some of the best ways on how to pick the best baitcasting reels for saltwater:
@@ -68,7 +68,7 @@ Below are some of the best ways on how to pick the best baitcasting reels for sa
 ●	And one of the best ways, in order to save more of your money, is to pick the last year’s model which have the same quality as the models today. 
 Bear in mind the things mentioned earlier to make sure that you can find the best product that will suit your needs when it comes to baitcasting.
 
-# Essential Tips to Consider 
+## Essential Tips to Consider 
 Knowing the importance of baitcasting reels for saltwater, finding the right one is indeed a must. To guide you more, I have prepared some essential tips below:
 
 ●	It is advised that you must look for different kinds of reels that are available to buy.
@@ -85,11 +85,11 @@ Knowing the importance of baitcasting reels for saltwater, finding the right one
 
 If you are able to understand the vital factors and these tips, it will be a lot easier to purchase the best baitcasting reels for saltwater for a specific fishing situation as well.
 
-# Reviews of the Best Baitcasting Reels for Saltwater
+## Reviews of the Best Baitcasting Reels for Saltwater
 Here are the reviews of the products that are considered to be the best ones available in the market today. Let’s get started!
 
 <a name="PennBattleIISpinningFishingReel"></a>
-**1.	Penn Battle II Spinning Fishing Reel**
+### 1.	Penn Battle II Spinning Fishing Reel
 
 One of the many things I love (and undoubtedly those who've already tried this reel) about Penn Battle II is that it can keep its price point low while still being a quality reel. 
 
@@ -110,7 +110,7 @@ However, the reel is heavy to carry, and some reports are saying that it loosens
 We reviewed the [Best Baitcasting Reel for Under 100](https://gitlab.com/Fishingstore/best-baitcasting-reel/wikis/Best-Baitcasting-Reel-for-Under-100) available on the market in 2018
 
 <a name="ShimanoCuradoIReels"></a>
-**2.	Shimano Curado I Reels**
+### 2.	Shimano Curado I Reels
 
 When it comes to baitcasting reels with a sleek and low-profile design, the Shimano Curado tops the list. It helps reduce vibration and improve smooth retrieving or casting all throughout. 
 
@@ -129,7 +129,7 @@ Although, this model is not suitable for those with the restricted budget due to
 |●	Offers an easy and satisfying fishing experience ||	 
 
 <a name="ShimanoSaragosaSWReels"></a>
-**3.	Shimano Saragosa SW Reels**
+### 3.	Shimano Saragosa SW Reels
  
 Of course, we want to make the best use of our hard-earned dollars as possible especially when it comes to big investments like baitcasting reels, and you'll never go wrong with Shimano Saragosa. That's an assurance! 
 
@@ -147,7 +147,7 @@ Shimano is no doubt a good investment to make, but its high price may hinder you
 |●	Can handle the most demanding conditions and species with pure power and elegance ||
 
 <a name="ShimanoCalcuttaBRoundReel"></a>
-**4.	Shimano Calcutta B Round Reel**
+### 4.	Shimano Calcutta B Round Reel
  
 If you're in the market for a dependable and quality baitcasting reel, then the Shimano Calcutta is what you need. It boasts cold-forged aluminum for the spool, frame, and side plates. 
 
@@ -166,7 +166,7 @@ With all the outstanding features, the Shimano Calcutta is high in price. In som
 |●	A bit tendency of backlashes ||
 
 <a name="PennSpinfisherVSpinningReel"></a>
-**5.	Penn Spinfisher V Spinning Reel**
+### 5.	Penn Spinfisher V Spinning Reel
  
 What makes Penn Spinfisher one of the most popular bait casters out there is its durability and versatility, not to mention it is waterproof in design. This means you can use the reel in any of your fishing activity, including saltwater.
  
@@ -183,7 +183,7 @@ On the contrary side, Penn Spinfisher may disappoint you with its poor-quality c
 |●	Can be able to handle even the most laborious saltwater works ||
 |●	Features super line spool with convenient line capacity rings ||	
 
-# Final Verdict
+## Final Verdict
  
 For those who love fishing whether from jetties, bridges, inshore marshes, or everywhere else, our top picks of the best baitcasting reels prove to be an incredible companion. Though, I'd prefer the **Penn Battle II baitcasting** reel more because it features durable and reliable construction, plus it gives a smooth performance. Above all, it is budget-friendly and makes my casting a lot more fun and enjoyable. 
 
