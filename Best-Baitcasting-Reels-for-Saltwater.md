@@ -10,13 +10,13 @@ These days, buying a baitcasting reel could be quite exciting and confusing at t
 ## Product Comparison Table
 For the top products that you can choose from, consider this table:
 
-| Name |	Price |	Rating |
-|-----|-------|--------|
-| Penn Battle II Spinning Fishing Reel | $ | 4.6 |
-| Shimano Curado I Reels | $$$ | 4.5 |
-| Shimano Saragosa SW Reels | $$$ | 4.4 |
-| Shimano Calcutta B Round Reel | $$ | 4.4 |
-| Penn Spinfisher V Spinning Reel | $ | 4.4 |
+| Name | Price | Rating |Review|
+|-----|-------|--------|------|
+| Penn Battle II Spinning Fishing Reel | $ | 4.6 | [View](#PennBattleIISpinningFishingReel) |
+| Shimano Curado I Reels | $$$ | 4.5 | [View](#ShimanoCuradoIReels) |
+| Shimano Saragosa SW Reels | $$$ | 4.4 | [View](#ShimanoSaragosaSWReels) |
+| Shimano Calcutta B Round Reel | $$ | 4.4 | [View](#ShimanoCalcuttaBRoundReel) |
+| Penn Spinfisher V Spinning Reel | $ | 4.4 | [View](#PennSpinfisherVSpinningReel) |
 
 # Baitcasting Reels vs. Spinning Reels
 Let us first know the difference between baitcasting reels and spinning reels. 
@@ -88,6 +88,7 @@ If you are able to understand the vital factors and these tips, it will be a lot
 # Reviews of the Best Baitcasting Reels for Saltwater
 Here are the reviews of the products that are considered to be the best ones available in the market today. Let’s get started!
 
+<a name="PennBattleIISpinningFishingReel"></a>
 **1.	Penn Battle II Spinning Fishing Reel**
 
 One of the many things I love (and undoubtedly those who've already tried this reel) about Penn Battle II is that it can keep its price point low while still being a quality reel. 
@@ -108,6 +109,7 @@ However, the reel is heavy to carry, and some reports are saying that it loosens
 
 We reviewed the [Best Baitcasting Reel for Under 100](https://gitlab.com/Fishingstore/best-baitcasting-reel/wikis/Best-Baitcasting-Reel-for-Under-100) available on the market in 2018
 
+<a name="ShimanoCuradoIReels"></a>
 **2.	Shimano Curado I Reels**
 
 When it comes to baitcasting reels with a sleek and low-profile design, the Shimano Curado tops the list. It helps reduce vibration and improve smooth retrieving or casting all throughout. 
@@ -125,7 +127,8 @@ Although, this model is not suitable for those with the restricted budget due to
 |●	Includes 5+1 bearing system ||
 |●	Both sides of bearings have shields to prevent sand and salt from meddling with the rotation ||
 |●	Offers an easy and satisfying fishing experience ||	 
- 
+
+<a name="ShimanoSaragosaSWReels"></a>
 **3.	Shimano Saragosa SW Reels**
  
 Of course, we want to make the best use of our hard-earned dollars as possible especially when it comes to big investments like baitcasting reels, and you'll never go wrong with Shimano Saragosa. That's an assurance! 
@@ -143,6 +146,7 @@ Shimano is no doubt a good investment to make, but its high price may hinder you
 |●	Available in different sizes ||
 |●	Can handle the most demanding conditions and species with pure power and elegance ||
 
+<a name="ShimanoCalcuttaBRoundReel"></a>
 **4.	Shimano Calcutta B Round Reel**
  
 If you're in the market for a dependable and quality baitcasting reel, then the Shimano Calcutta is what you need. It boasts cold-forged aluminum for the spool, frame, and side plates. 
@@ -161,6 +165,7 @@ With all the outstanding features, the Shimano Calcutta is high in price. In som
 |●	Good value ||
 |●	A bit tendency of backlashes ||
 
+<a name="PennSpinfisherVSpinningReel"></a>
 **5.	Penn Spinfisher V Spinning Reel**
  
 What makes Penn Spinfisher one of the most popular bait casters out there is its durability and versatility, not to mention it is waterproof in design. This means you can use the reel in any of your fishing activity, including saltwater.
