@@ -10,13 +10,13 @@ These days, buying a baitcasting reel could be quite exciting and confusing at t
 ## Product Comparison Table
 For the top products that you can choose from, consider this table:
 
-| Name | Price | Rating |Review|
-|-----|-------|--------|------|
-| Penn Battle II Spinning Fishing Reel | $ | 4.6 | [View](#PennBattleIISpinningFishingReel) |
-| Shimano Curado I Reels | $$$ | 4.5 | [View](#ShimanoCuradoIReels) |
-| Shimano Saragosa SW Reels | $$$ | 4.4 | [View](#ShimanoSaragosaSWReels) |
-| Shimano Calcutta B Round Reel | $$ | 4.4 | [View](#ShimanoCalcuttaBRoundReel) |
-| Penn Spinfisher V Spinning Reel | $ | 4.4 | [View](#PennSpinfisherVSpinningReel) |
+| Name || Price | Rating |Review|
+|-----|------|-------|--------|------|
+| Penn Battle II Spinning Fishing Reel |![Best Baitcasting Reels for Saltwater](https://i.imgur.com/oSDSP6H.png)| $ | 4.6 | [View](#PennBattleIISpinningFishingReel) |
+| Shimano Curado I Reels |![Best Baitcasting Reels for Saltwater](https://images-na.ssl-images-amazon.com/images/I/71OL5IthavL._SL125_.jpg)| $$$ | 4.5 | [View](#ShimanoCuradoIReels) |
+| Shimano Saragosa SW Reels |![Best Baitcasting Reels for Saltwater](https://images-na.ssl-images-amazon.com/images/I/41lVp%2BdaZpL._AC_UL125_.jpg)| $$$ | 4.4 | [View](#ShimanoSaragosaSWReels) |
+| Shimano Calcutta B Round Reel |![Best Baitcasting Reels for Saltwater](https://images-na.ssl-images-amazon.com/images/I/41obsajM7FL._AC_UL125_.jpg)| $$ | 4.4 | [View](#ShimanoCalcuttaBRoundReel) |
+| Penn Spinfisher V Spinning Reel |![Best Baitcasting Reels for Saltwater](https://images-na.ssl-images-amazon.com/images/I/71mGZ7nVH0L._AC_UL125_.jpg)| $ | 4.4 | [View](#PennSpinfisherVSpinningReel) |
 
 ## Baitcasting Reels vs. Spinning Reels
 Let us first know the difference between baitcasting reels and spinning reels. 
@@ -90,6 +90,7 @@ Here are the reviews of the products that are considered to be the best ones ava
 
 <a name="PennBattleIISpinningFishingReel"></a>
 ### 1.	Penn Battle II Spinning Fishing Reel
+![Best Baitcasting Reels for Saltwater](https://i.imgur.com/J30zIFR.png)
 
 One of the many things I love (and undoubtedly those who've already tried this reel) about Penn Battle II is that it can keep its price point low while still being a quality reel. 
 
